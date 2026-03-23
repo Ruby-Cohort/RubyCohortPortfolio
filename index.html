@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <script src="https://kit.fontawesome.com/0929cd5af4.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <!-- Header Section -->
+        <nav>
+            <h2> <a href="/">.Double D</a> </h2>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+
+            <div><a href="#contact">Contact</a></div>
+        </nav>
+
+
+        <!-- Hero Section -->
+        <section>
+            <div>
+                <div>
+                    <h1>Hi, I am <span>Daniel Dada</span></h1>
+                    <h4>Frontend Developer and Product Design</h4>
+                    <p>
+                        Welcome to my website! I am a passionate Frontend Developer with a knack for creating engaging
+                        and
+                        user-friendly
+                        web
+                        applications. With a strong foundation in HTML, CSS, and JavaScript, I strive to build seamless
+                        digital
+                        experiences that
+                        captivate users and drive results.
+                    </p>
+                </div>
+
+                <ul>
+                    <li><a href="">Hire Me</a></li>
+                    <li><a href="">Let's Talk</a></li>
+                </ul>
+
+                <ul>
+                    <li>
+                        <i class="fa-brands fa-facebook"></i>
+                    </li>
+
+                    <li>
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </li>
+                </ul>
+            </div>
+
+            <img src="/image 5.png" width="200" alt="Profile picture">
+        </section>
+    </header>
+
+    <br>
+
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div>
+            <i class="fa-solid fa-bolt"></i>
+            <h2>Skills</h2>
+        </div>
+
+        <div>
+            <div>
+                <i class="fa-solid fa-palette"></i>
+                <h2>UI/UX Design</h2>
+                <p>Creating intuitive and beautiful interfaces based on clients preference</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Frontend Development</h2>
+                <p>Modern Readct and Tailwind architectures</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-database"></i>
+                <h2>Backend Development</h2>
+                <p>Scalable logic and clean codebases using modern technologies</p>
+            </div>
+
+            <div>
+                <i class="fa-brands fa-figma"></i>
+                <h2>Figma</h2>
+                <p>Prototyping and design system following the modern design principles</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- Project section -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <br><br>
+
+        <div>
+            <img src="https://cdn.dribbble.com/userupload/32643395/file/original-85bba5da4f4df2c5665c968bf6880721.png?resize=1504x1128&vertical=center"
+                width="300" alt="">
+
+            <div>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Github</li>
+                </ul>
+
+                <div>
+                    <h2>Portfolio Landing Page</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, incidunt iusto qui
+                        cupiditate
+                        mollitia
+                        repellat, eveniet officia provident minus dolore quam. Sapiente voluptatem illo minima similique
+                        ab
+                        fugiat
+                        harum
+                        exercitationem!</p>
+                </div>
+
+                <div>
+                    <button>View Demo</button>
+                    <button>Github Repo</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <div id="contacts" class="contacts">
+        <h2>Contact</h2>
+
+        <form action="">
+            <label for="name">Name</label>
+            <input type="text" id="name">
+
+            <br><br>
+
+            <label for="email">Email</label>
+            <input type="email" id="email">
+
+            <br><br>
+
+            <label for="phone">phone</label>
+            <input type="tel" id="phone">
+
+            <br><br>
+
+            <label for="msg">Message</label>
+            <br>
+            <textarea type="text" id="msg" placeholder="Your message"></textarea>
+            <br><br>
+            <button>Send Message</button>
+        </form>
+
+    </div>
+
+    <footer id="footer" class="footer">
+        <p>&copy; <span id="year"></span> | Double D | All rights reserved.</p>
+    </footer>
+
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear()
+    </script>
+</body>
+
+</html>
